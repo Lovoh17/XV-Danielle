@@ -3,8 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="icon" href="/logo.png" type="image/png">
   <title>Danielle Aurora · XV Años</title>
   <style>
+
+    .codigo-nota {
+  color: #6B4B4B;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.paleta-colores {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.color-muestra {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.color-rosa-claro {
+  background: #FFB6C1;
+}
+
+.color-rosa {
+  background: #FF69B4;
+}
+
+.color-rosa-oscuro {
+  background: #C71585;
+}
+
+.color-dorado-claro {
+  background: #FFD700;
+}
+
+.color-dorado {
+  background: #DAA520;
+}
+
+@media (max-width: 480px) {
+  .codigo-nota {
+    font-size: 10px;
+  }
+  
+  .codigo-icono {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .color-muestra {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .paleta-colores {
+    gap: 6px;
+  }
+}
     /* ===== ESTILOS GENERALES ===== */
     @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
 
@@ -1117,30 +1185,31 @@
     </div>
 
     <div class="panel panel-vestimenta">
-      <div class="seccion-codigos">
-        <div class="codigo-item">
-          <div class="codigo-titulo">CÓDIGO DE<br>VESTIMENTA</div>
-          <div class="codigo-icono">
-            <img class="icono-imagen" src="/formal.png" alt="Vestimenta">
-          </div>
-          <div class="codigo-descripcion">Vestimenta Formal</div>
-        </div>
-
-        <div class="linea-vertical"></div>
-
-        <div class="codigo-item">
-          <div class="codigo-titulo">MUESTRA DE<br>CARIÑO</div>
-          <div class="codigo-icono">
-            <img class="icono-imagen" src="/sobre.png" alt="Regalo">
-          </div>
-          <div class="codigo-descripcion">Regalo de sobre</div>
-        </div>
+  <div class="seccion-codigos">
+    <div class="codigo-item">
+      <div class="codigo-titulo">CÓDIGO DE<br>VESTIMENTA</div>
+      <div class="codigo-icono">
+        <img class="icono-imagen" src="/formal.png" alt="Vestimenta">
       </div>
-
-      <div class="imagen-vestimenta-container">
-        <img class="imagen-principal" src="/cinco.jpg" alt="Foto principal">
-      </div>
+      <div class="codigo-descripcion">Vestimenta Formal</div>
+      <div class="codigo-nota">Se reservan todos los<br>tonos rosados y dorados</div>
     </div>
+
+    <div class="linea-vertical"></div>
+
+    <div class="codigo-item">
+      <div class="codigo-titulo">MUESTRA DE<br>CARIÑO</div>
+      <div class="codigo-icono">
+        <img class="icono-imagen" src="/sobre.png" alt="Regalo">
+      </div>
+      <div class="codigo-descripcion">Regalo de sobre</div>
+    </div>
+  </div>
+
+  <div class="imagen-vestimenta-container">
+    <img class="imagen-principal" src="/cinco.jpg" alt="Foto principal">
+  </div>
+</div>
 
     <div class="panel panel-countdown">
       <div class="countdown-decoracion"></div>
