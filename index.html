@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Danielle Aurora · XV Años</title>
+  <style>
+    /* ===== ESTILOS GENERALES ===== */
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+    :root {
+      --rosa-elegante: #ffffff;
+      --azul-elegante: #ffffff;
+      --sombra-azul: #2b2525;
+      --sombra-rosa: #602936;
+      --dorado: #D4AF8C;
+      --crema: #F5E6D3;
+      --marron-oscuro: #2C1810;
+      --fondo-marron: #C4A59A;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: black;
+      font-family: 'Libre Baskerville', serif;
+      overflow: hidden;
+    }
+
+    /* ===== CONTENEDOR SCROLL ===== */
+    .scroll-container {
+      height: 100vh;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      -webkit-overflow-scrolling: touch;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* ===== PANELES ===== */
+    .panel {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      overflow: hidden;
+    }
+
+    .tu-foto-fondo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .velo-sutil {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+      z-index: 10;
+    }
+
+    /* ===== PANEL 1 - NOMBRES ===== */
+    .nombres-centrados {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      width: 100%;
+      padding: 0 20px;
+    }
+
+    .danielle {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16vw;
+      font-weight: 700;
+      font-style: italic;
+      color: white;
+      text-shadow: 
+        0 0 20px rgba(212, 175, 140, 0.8),
+        0 0 40px rgba(212, 175, 140, 0.5),
+        4px 4px 8px rgba(0,0,0,0.8);
+      letter-spacing: 6px;
+      line-height: 1;
+      text-transform: uppercase;
+      margin-bottom: 3vw;
+      animation: brilloSuave 3s ease-in-out infinite;
+    }
+
+    .aurora {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16vw;
+      font-weight: 700;
+      font-style: italic;
+      color: white;
+      text-shadow: 
+        0 0 20px rgba(212, 175, 140, 0.8),
+        0 0 40px rgba(212, 175, 140, 0.5),
+        4px 4px 8px rgba(0,0,0,0.8);
+      letter-spacing: 6px;
+      line-height: 1;
+      text-transform: uppercase;
+      animation: brilloSuave 3s ease-in-out infinite 1.5s;
+    }
+
+    @keyframes brilloSuave {
+      0%, 100% { 
+        text-shadow: 
+          0 0 20px rgba(212, 175, 140, 0.8),
+          0 0 40px rgba(212, 175, 140, 0.5),
+          4px 4px 8px rgba(0,0,0,0.8);
+      }
+      50% { 
+        text-shadow: 
+          0 0 30px rgba(212, 175, 140, 1),
+          0 0 60px rgba(212, 175, 140, 0.7),
+          4px 4px 8px rgba(0,0,0,0.8);
+      }
+    }
+
+    /* ===== TEXTO ABAJO (PANELES 2-4) ===== */
+    .texto-abajo {
+      position: absolute;
+      bottom: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      max-width: 800px;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .linea-superior, .linea-inferior {
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--dorado), transparent);
+      box-shadow: 0 0 15px rgba(212, 175, 140, 0.8);
+    }
+
+    .linea-superior {
+      margin-bottom: 25px;
+    }
+
+    .linea-inferior {
+      width: 100px;
+      margin-top: 30px;
+    }
+
+    .texto-cita {
+      color: white;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 6.5vw;
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.4;
+      letter-spacing: 2px;
+      text-shadow: 
+        0 0 15px rgba(212, 175, 140, 0.6),
+        3px 3px 10px rgba(0,0,0,0.9);
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .texto-invitacion {
+      color: rgba(255, 255, 255, 0.95);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 5vw;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.5;
+      letter-spacing: 1.5px;
+      text-shadow: 
+        0 0 10px rgba(212, 175, 140, 0.5),
+        2px 2px 8px rgba(0,0,0,0.8);
+      margin-top: 15px;
+    }
+
+    /* ===== PANEL 5 - MISA ===== */
+    .panel-misa {
+      background: var(--fondo-marron);
+    }
+
+    .contenedor-tarjeta {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      z-index: 30;
+    }
+
+    .tarjeta-misa {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(180deg, #9B7B7B 0%, #7B5B5B 100%);
+      border-radius: 20px;
+      padding: 40px 30px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+
+    .esquina {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+    }
+
+    .esquina-sup-izq {
+      top: 15px;
+      left: 15px;
+      border-top: 3px solid var(--dorado);
+      border-left: 3px solid var(--dorado);
+      border-radius: 10px 0 0 0;
+    }
+
+    .esquina-sup-der {
+      top: 15px;
+      right: 15px;
+      border-top: 3px solid var(--dorado);
+      border-right: 3px solid var(--dorado);
+      border-radius: 0 10px 0 0;
+    }
+
+    .esquina-inf-izq {
+      bottom: 15px;
+      left: 15px;
+      border-bottom: 3px solid var(--dorado);
+      border-left: 3px solid var(--dorado);
+      border-radius: 0 0 0 10px;
+    }
+
+    .esquina-inf-der {
+      bottom: 15px;
+      right: 15px;
+      border-bottom: 3px solid var(--dorado);
+      border-right: 3px solid var(--dorado);
+      border-radius: 0 0 10px 0;
+    }
+
+    .contenido {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+    }
+
+    .titulo {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .iglesia {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 15px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.5;
+      letter-spacing: 0.5px;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+    }
+
+    .fecha-texto {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 14px;
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .tarjeta-calendario {
+      background: linear-gradient(135deg, #F8E8E0 0%, #F0D8D0 100%);
+      border-radius: 15px;
+      padding: 25px 20px;
+      margin: 0 auto 25px;
+      max-width: 280px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    .mes-titulo {
+      color: var(--marron-oscuro);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 8px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .dias-semana {
+      color: #5C3828;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 8px;
+      margin-bottom: 12px;
+    }
+
+    .calendario-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .dia-numero {
+      color: var(--marron-oscuro);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 14px;
+      font-weight: 400;
+      padding: 5px;
+    }
+
+    .dia-destacado {
+      background: var(--dorado);
+      color: white;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      font-weight: 700;
+      box-shadow: 0 0 15px rgba(212, 175, 140, 0.6);
+    }
+
+    .hora-texto {
+      color: var(--marron-oscuro);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16px;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 2px;
+      margin-top: 15px;
+      text-transform: uppercase;
+    }
+
+    .madrina-texto {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 13px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.6;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .nombre-madrina {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ===== PANEL 6 - FIESTA ===== */
+    .panel-fiesta {
+      background: var(--fondo-marron);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lineas-decorativas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      z-index: 5;
+    }
+
+    .linea-dorada {
+      position: absolute;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+      opacity: 0.6;
+    }
+
+    .linea-1 {
+      top: 20px;
+      right: -50%;
+      width: 150%;
+      transform: rotate(-15deg);
+    }
+
+    .linea-2 {
+      top: 50px;
+      right: -50%;
+      width: 140%;
+      transform: rotate(-12deg);
+      animation: brillo 3s ease-in-out infinite;
+    }
+
+    .linea-3 {
+      top: 80px;
+      right: -50%;
+      width: 130%;
+      transform: rotate(-18deg);
+    }
+
+    @keyframes brillo {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.8; }
+    }
+
+    .circulo-decorativo {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #D4AF37;
+      border-radius: 50%;
+      opacity: 0.7;
+      z-index: 6;
+    }
+
+    .circulo-1 { top: 35px; right: 25%; }
+    .circulo-2 { top: 65px; right: 15%; }
+    .circulo-3 { top: 45px; right: 35%; }
+    .circulo-4 { top: 75px; right: 28%; animation: pulso 2s ease-in-out infinite; }
+
+    @keyframes pulso {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.3); opacity: 1; }
+    }
+
+    .contenido-superior {
+      position: relative;
+      z-index: 10;
+      padding: 80px 30px 30px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .escudo-container {
+      flex-shrink: 0;
+      width: 100px;
+      height: 100px;
+      background: #5C2E2E;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      overflow: hidden;
+    }
+
+    .escudo-placeholder {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .texto-principal {
+      flex: 1;
+      padding-top: 10px;
+      width: 300px;
+      height: 300px;
+    }
+
+    .mensaje {
+      color: #4A2828;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.6;
+      letter-spacing: 0.5px;
+      text-align: left;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .casino-nombre {
+      color: #4A2828;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .imagen-principal-container {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 50vh;
+      overflow: hidden;
+    }
+
+    .imagen-principal {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+    }
+
+    .placeholder-imagen {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(196,165,154,0.3) 0%, rgba(196,165,154,0.1) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8B6B5B;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-style: italic;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ===== PANEL 7 - VESTIMENTA ===== */
+    .panel-vestimenta {
+      background: var(--fondo-marron);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .seccion-codigos {
+      padding: 60px 20px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-around;
+      gap: 20px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .codigo-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .codigo-titulo {
+      color: #4A2828;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 14px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .codigo-icono {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icono-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+    }
+
+    .codigo-descripcion {
+      color: #FFFFFF;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .linea-vertical {
+      width: 2px;
+      height: 120px;
+      background: #8B6B5B;
+      opacity: 0.5;
+      margin-top: 40px;
+    }
+
+    .imagen-vestimenta-container {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: calc(100vh - 280px);
+      overflow: hidden;
+      border-radius: 50% 50% 0 0 / 8% 8% 0 0;
+    }
+
+    .imagen-vestimenta-container .imagen-principal {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+    }
+
+    .icono-imagen {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    /* ===== PANEL CUENTA REGRESIVA ===== */
+    .panel-countdown {
+      background: linear-gradient(180deg, #1a0a0a 0%, #3d2828 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .countdown-decoracion {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.1;
+      background-image: 
+        radial-gradient(circle at 20% 30%, var(--dorado) 2px, transparent 2px),
+        radial-gradient(circle at 80% 70%, var(--dorado) 2px, transparent 2px),
+        radial-gradient(circle at 40% 80%, var(--dorado) 1px, transparent 1px),
+        radial-gradient(circle at 90% 20%, var(--dorado) 1px, transparent 1px);
+      background-size: 100px 100px, 120px 120px, 80px 80px, 90px 90px;
+      animation: estrellas 20s linear infinite;
+    }
+
+    @keyframes estrellas {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(100px); }
+    }
+
+    .countdown-contenido {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .countdown-titulo {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 32px;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      text-shadow: 0 4px 15px rgba(212, 175, 140, 0.5);
+    }
+
+    .countdown-subtitulo {
+      color: var(--dorado);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 2px;
+      margin-bottom: 50px;
+      text-transform: uppercase;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .countdown-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid var(--dorado);
+      border-radius: 15px;
+      padding: 20px 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .countdown-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(212, 175, 140, 0.4);
+    }
+
+    .countdown-numero {
+      color: white;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 10px;
+      text-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+    }
+
+    .countdown-label {
+      color: var(--dorado);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .countdown-fecha-final {
+      color: var(--crema);
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16px;
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 1px;
+      margin-top: 50px;
+      opacity: 0.8;
+    }
+
+    /* ===== PANEL LOGO FINAL ===== */
+    .panel-logo-final {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-fondo-imagen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .logo-contenido-final {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 500px;
+      padding: 40px;
+    }
+
+    .logo-central {
+      width: 100%;
+      max-width: 350px;
+      height: auto;
+      filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.4));
+      animation: suaveFlotacion 6s ease-in-out infinite;
+      margin-bottom: 50px;
+    }
+
+    @keyframes suaveFlotacion {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* ===== BOTÓN CONFIRMAR ASISTENCIA ===== */
+    .btn-confirmar {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--dorado) 0%, #C49A6C 100%);
+      color: white;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      padding: 18px 45px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(212, 175, 140, 0.4);
+      transition: all 0.3s ease;
+      border: 2px solid white;
+    }
+
+    .btn-confirmar:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(212, 175, 140, 0.6);
+      background: linear-gradient(135deg, #C49A6C 0%, var(--dorado) 100%);
+    }
+
+    .btn-confirmar:active {
+      transform: translateY(-2px);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 480px) {
+      .danielle, .aurora {
+        font-size: 14vw;
+      }
+      
+      .danielle { margin-bottom: 4vw; }
+      
+      .texto-cita { 
+        font-size: 7vw;
+        letter-spacing: 1px;
+      }
+      
+      .texto-invitacion { 
+        font-size: 5.2vw;
+        letter-spacing: 1px;
+      }
+      
+      .texto-abajo { 
+        bottom: 8%;
+        width: 95%;
+      }
+      
+      .tarjeta-misa {
+        padding: 30px 20px;
+      }
+      
+      .titulo { font-size: 16px; }
+      .mes-titulo { font-size: 24px; }
+      
+      .contenido-superior {
+        padding: 60px 20px 20px;
+        gap: 15px;
+      }
+      
+      .escudo-container {
+        width: 100px;
+        height: 100px;
+      }
+      
+      .mensaje { font-size: 14px; }
+      .casino-nombre { 
+        font-size: 20px;
+        margin-top: -50px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+       }
+      
+      .imagen-principal-container {
+        height: 50vh;
+      }
+      
+      .seccion-codigos {
+        padding: 40px 15px 20px;
+        gap: 15px;
+      }
+      
+      .codigo-titulo { font-size: 12px; }
+      .codigo-icono { width: 70px; height: 70px; }
+      .icono-placeholder { font-size: 40px; }
+      .codigo-descripcion { font-size: 14px; }
+      
+      .imagen-vestimenta-container {
+        height: calc(100vh - 240px);
+      }
+
+      .countdown-titulo {
+        font-size: 24px;
+      }
+
+      .countdown-subtitulo {
+        font-size: 14px;
+        margin-bottom: 30px;
+      }
+
+      .countdown-grid {
+        gap: 12px;
+        padding: 0 10px;
+      }
+
+      .countdown-box {
+        padding: 15px 10px;
+      }
+
+      .countdown-numero {
+        font-size: 36px;
+      }
+
+      .countdown-label {
+        font-size: 11px;
+      }
+
+      .countdown-fecha-final {
+        font-size: 14px;
+        margin-top: 30px;
+      }
+
+      .logo-central {
+        max-width: 300px;
+        margin-bottom: 40px;
+      }
+
+      .logo-contenido-final {
+        padding: 30px 20px;
+      }
+
+      .btn-confirmar {
+        font-size: 16px;
+        padding: 15px 35px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-container">
+    <div class="panel">
+      <img class="tu-foto-fondo" src="/Gudelia María - 2026-02-04 19.46.44.jpg" alt="Fondo XV años">
+      <div class="velo-sutil"></div>
+      <div class="nombres-centrados">
+        <div class="danielle">DANIELLE</div>
+        <div class="aurora">AURORA</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <img class="tu-foto-fondo" src="/dos.jpg" alt="Celebración">
+      <div class="velo-sutil"></div>
+      <div class="texto-abajo">
+        <div class="linea-superior"></div>
+        <div class="texto-cita">
+          Hace 15 años Dios me<br>
+          regaló la vida y una<br>
+          gran familia
+        </div>
+        <div class="texto-invitacion">
+          Hoy te quiero invitar<br>
+          a celebrar mi edad soñada...
+        </div>
+        <div class="linea-inferior"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <img class="tu-foto-fondo" src="/tres.jpg" alt="XV años">
+      <div class="velo-sutil"></div>
+      <div class="texto-abajo">
+        <div class="linea-superior"></div>
+        <div class="texto-cita">Mis XV Años</div>
+        <div class="linea-inferior"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <img class="tu-foto-fondo" src="/cuatro.jpg" alt="Invitación">
+      <div class="velo-sutil"></div>
+      <div class="texto-abajo">
+        <div class="linea-superior"></div>
+        <div class="texto-invitacion">
+          Porque son parte de mi vida,<br>
+          porque simplemente los quiero,<br>
+          es mi deseo que compartan conmigo<br>
+          la alegría de hacer mi sueño realidad
+        </div>
+        <div class="linea-inferior"></div>
+      </div>
+    </div>
+
+    <div class="panel panel-misa">
+      <div class="contenedor-tarjeta">
+        <div class="tarjeta-misa">
+          <div class="esquina esquina-sup-izq"></div>
+          <div class="esquina esquina-sup-der"></div>
+          <div class="esquina esquina-inf-izq"></div>
+          <div class="esquina esquina-inf-der"></div>
+
+          <div class="contenido">
+            <br>
+            <div class="titulo">Misa de Acción de Gracias:</div>
+            <br>
+            <div class="iglesia">
+              Capilla del Colegio Josefino<br>
+              Nuestra Señora de la Paz
+            </div>
+            <br>
+            <div class="fecha-texto">14 de Marzo 2026</div>
+            <br>
+            <div class="tarjeta-calendario">
+              <div class="mes-titulo">MARZO</div>
+              <div class="dias-semana">L  M  M  J  V  S  D</div>
+              <div class="calendario-grid">
+                <div class="dia-numero"></div>
+                <div class="dia-numero"></div>
+                <div class="dia-numero"></div>
+                <div class="dia-numero"></div>
+                <div class="dia-numero"></div>
+                <div class="dia-numero">1</div>
+                <div class="dia-numero">2</div>
+                <div class="dia-numero">3</div>
+                <div class="dia-numero">4</div>
+                <div class="dia-numero">5</div>
+                <div class="dia-numero">6</div>
+                <div class="dia-numero">7</div>
+                <div class="dia-numero">8</div>
+                <div class="dia-numero">9</div>
+                <div class="dia-numero">10</div>
+                <div class="dia-numero">11</div>
+                <div class="dia-numero">12</div>
+                <div class="dia-numero">13</div>
+                <div class="dia-numero"><div class="dia-destacado">14</div></div>
+                <div class="dia-numero">15</div>
+                <div class="dia-numero">16</div>
+                <div class="dia-numero">17</div>
+                <div class="dia-numero">18</div>
+                <div class="dia-numero">19</div>
+                <div class="dia-numero">20</div>
+                <div class="dia-numero">21</div>
+                <div class="dia-numero">22</div>
+                <div class="dia-numero">23</div>
+                <div class="dia-numero">24</div>
+                <div class="dia-numero">25</div>
+                <div class="dia-numero">26</div>
+                <div class="dia-numero">27</div>
+                <div class="dia-numero">28</div>
+                <div class="dia-numero">29</div>
+                <div class="dia-numero">30</div>
+                <div class="dia-numero">31</div>
+              </div>
+              <div class="hora-texto">5:00 PM</div>
+            </div>
+            <br>
+            <div class="madrina-texto">Ofrecida por su madrina</div>
+            <br>
+            <div class="nombre-madrina">Sor Olga María Rosa García</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="panel panel-fiesta">
+      <div class="lineas-decorativas">
+        <div class="linea-dorada linea-1"></div>
+        <div class="linea-dorada linea-2"></div>
+        <div class="linea-dorada linea-3"></div>
+      </div>
+
+      <div class="circulo-decorativo circulo-1"></div>
+      <div class="circulo-decorativo circulo-2"></div>
+      <div class="circulo-decorativo circulo-3"></div>
+      <div class="circulo-decorativo circulo-4"></div>
+
+      <div class="contenido-superior">
+        <div class="escudo-container">
+          <img class="escudo-placeholder" src="/logo.png" alt="Escudo">
+        </div>
+
+        <div class="texto-principal">
+          <div class="mensaje">
+            Después de la misa agradecemos su presencia a partir de las 7:00 PM para celebrar en el.
+          </div>
+        </div>
+      </div>
+      <div class="casino-nombre">
+        Casino Migueleño - CSM
+      </div>
+
+      <div class="imagen-principal-container">
+        <img class="imagen-principal" src="/sin_fondo.png" alt="Celebración">
+      </div>
+    </div>
+
+    <div class="panel panel-vestimenta">
+      <div class="seccion-codigos">
+        <div class="codigo-item">
+          <div class="codigo-titulo">CÓDIGO DE<br>VESTIMENTA</div>
+          <div class="codigo-icono">
+            <img class="icono-imagen" src="/formal.png" alt="Vestimenta">
+          </div>
+          <div class="codigo-descripcion">Vestimenta Formal</div>
+        </div>
+
+        <div class="linea-vertical"></div>
+
+        <div class="codigo-item">
+          <div class="codigo-titulo">MUESTRA DE<br>CARIÑO</div>
+          <div class="codigo-icono">
+            <img class="icono-imagen" src="/sobre.png" alt="Regalo">
+          </div>
+          <div class="codigo-descripcion">Regalo de sobre</div>
+        </div>
+      </div>
+
+      <div class="imagen-vestimenta-container">
+        <img class="imagen-principal" src="/cinco.jpg" alt="Foto principal">
+      </div>
+    </div>
+
+    <div class="panel panel-countdown">
+      <div class="countdown-decoracion"></div>
+      
+      <div class="countdown-contenido">
+        <div class="countdown-titulo">Faltan</div>
+        <div class="countdown-subtitulo">Para mi gran día</div>
+        
+        <div class="countdown-grid">
+          <div class="countdown-box">
+            <div class="countdown-numero" id="dias">00</div>
+            <div class="countdown-label">Días</div>
+          </div>
+          
+          <div class="countdown-box">
+            <div class="countdown-numero" id="horas">00</div>
+            <div class="countdown-label">Horas</div>
+          </div>
+          
+          <div class="countdown-box">
+            <div class="countdown-numero" id="minutos">00</div>
+            <div class="countdown-label">Minutos</div>
+          </div>
+          
+          <div class="countdown-box">
+            <div class="countdown-numero" id="segundos">00</div>
+            <div class="countdown-label">Segundos</div>
+          </div>
+        </div>
+        
+        <div class="countdown-fecha-final">14 de Marzo de 2026 · 5:00 PM</div>
+      </div>
+    </div>
+
+    <div class="panel panel-vestimenta">
+      <div class="seccion-codigos">
+        <div class="codigo-item">
+          <div class="codigo-titulo">
+            Con la bendición de Dios y<br>
+            el amor de mis padres y abuelos, me siento feliz de llegar<br>
+            a este momento tan especial: el día en que dejo atrás mi infancia<br>
+            y comienzo un nuevo viaje lleno de sueños.
+          </div>
+        </div>
+      </div>
+
+      <div class="imagen-vestimenta-container">
+        <img class="imagen-principal" src="/seis.jpg" alt="Foto principal">
+      </div>
+    </div>
+
+    <div class="panel panel-logo-final">
+      <img class="logo-fondo-imagen" src="/fondo_dos.png" alt="Fondo">
+      
+      <div class="logo-contenido-final">
+        <img class="logo-central" src="/logo.png" alt="Logo XV Años">
+        
+        <a href="https://rsvp.online/krjsik" class="btn-confirmar" target="_blank">
+          Confirmar Asistencia
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function actualizarCuentaRegresiva() {
+      const fechaObjetivo = new Date('2026-03-14T17:00:00').getTime();
+      
+      setInterval(function() {
+        const ahora = new Date().getTime();
+        const diferencia = fechaObjetivo - ahora;
+        
+        const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+        const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+        
+        document.getElementById('dias').textContent = dias.toString().padStart(2, '0');
+        document.getElementById('horas').textContent = horas.toString().padStart(2, '0');
+        document.getElementById('minutos').textContent = minutos.toString().padStart(2, '0');
+        document.getElementById('segundos').textContent = segundos.toString().padStart(2, '0');
+        
+        if (diferencia < 0) {
+          document.getElementById('dias').textContent = '00';
+          document.getElementById('horas').textContent = '00';
+          document.getElementById('minutos').textContent = '00';
+          document.getElementById('segundos').textContent = '00';
+        }
+      }, 1000);
+    }
+    
+    actualizarCuentaRegresiva();
+  </script>
+</body>
+</html>
